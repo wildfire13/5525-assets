@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="highBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c4b082"/>
+      <stop offset="100%" stop-color="#87734d"/>
+    </linearGradient>
+    <linearGradient id="stoneTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#efe0b6"/>
+      <stop offset="60%" stop-color="#d4bd87"/>
+      <stop offset="100%" stop-color="#b49a62"/>
+    </linearGradient>
+    <linearGradient id="cliffFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b7650"/>
+      <stop offset="100%" stop-color="#5a492e"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#highBase)"/>
+  <!-- Lower step tier -->
+  <rect x="8" y="24" width="112" height="92" rx="8" fill="url(#cliffFace)" stroke="#3e311d" stroke-width="3"/>
+  <!-- Mid terrace -->
+  <rect x="12" y="18" width="104" height="78" rx="7" fill="#c7b07c" stroke="#534227" stroke-width="2.5"/>
+  <!-- Raised plateau top -->
+  <rect x="20" y="14" width="88" height="66" rx="6" fill="url(#stoneTop)" stroke="#6c5631" stroke-width="2.5"/>
+  <!-- Stone paving lines -->
+  <g stroke="#9b8251" stroke-width="1.6" opacity="0.65">
+    <line x1="22" y1="36" x2="106" y2="36"/>
+    <line x1="22" y1="58" x2="106" y2="58"/>
+    <line x1="52" y1="16" x2="52" y2="78"/>
+    <line x1="78" y1="16" x2="78" y2="78"/>
+  </g>
+  <!-- Ascending stone steps at front -->
+  <rect x="44" y="80" width="40" height="9" rx="2" fill="#dfd0a2" stroke="#5a4729" stroke-width="1.8"/>
+  <rect x="40" y="91" width="48" height="9" rx="2" fill="#cdb986" stroke="#5a4729" stroke-width="1.8"/>
+  <rect x="36" y="102" width="56" height="9" rx="2" fill="#b7a16d" stroke="#5a4729" stroke-width="1.8"/>
+  <!-- Golden vantage chevron emblem -->
+  <path d="M52 50 L64 36 L76 50" fill="none" stroke="#c48a1b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 60 L64 50 L72 60" fill="none" stroke="#c48a1b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+</svg>

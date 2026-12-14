@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="hazFloor" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#8b4f45"/>
+      <stop offset="100%" stop-color="#4e2624"/>
+    </radialGradient>
+    <linearGradient id="ironSpike" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2d9d3"/>
+      <stop offset="45%" stop-color="#8f8380"/>
+      <stop offset="100%" stop-color="#3c2f30"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#hazFloor)"/>
+  <!-- Cracked pit center -->
+  <ellipse cx="64" cy="68" rx="48" ry="38" fill="#2e1414" stroke="#7d332d" stroke-width="3"/>
+  <!-- Brambles / warning fissures -->
+  <path d="M18 46 Q42 56 64 44 Q86 34 110 52" fill="none" stroke="#c84c3c" stroke-width="3.5" opacity="0.72"/>
+  <path d="M22 92 Q50 78 78 90 Q96 98 112 82" fill="none" stroke="#c84c3c" stroke-width="3.5" opacity="0.72"/>
+  <!-- Iron caltrop / thorn spikes -->
+  <g fill="url(#ironSpike)" stroke="#1f1111" stroke-width="2.5" stroke-linejoin="round">
+    <polygon points="38,76 48,34 58,76"/>
+    <polygon points="56,88 68,38 80,88"/>
+    <polygon points="74,74 86,32 96,74"/>
+    <polygon points="24,90 32,60 42,90"/>
+    <polygon points="88,92 98,60 108,92"/>
+  </g>
+  <!-- Crimson glint at tips -->
+  <circle cx="48" cy="36" r="2.8" fill="#ff7466"/>
+  <circle cx="68" cy="40" r="3" fill="#ff7466"/>
+  <circle cx="86" cy="34" r="2.8" fill="#ff7466"/>
+</svg>
